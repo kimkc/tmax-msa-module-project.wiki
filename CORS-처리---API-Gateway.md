@@ -3,15 +3,15 @@ CORS(Cross-Origin Resource Sharing):
 - 웹 애플리케이션은 리소스가 자신의 출처(도메인, 프로토콜, 포트)와 다를 때 교차 출처 HTTP 요청 제한
 - 해결책: 올바른 CORS 헤더를 포함한 응답을 반환
 
-## 문제:
+## 문제
 - 클라이언트에서 외부 API 서버로 요청을 보내서 CORS 문제 발생
   - 모놀리틱 서버에서 CORS 처리 경험만 있고 MSA API Gateway 처음인 문제
 
-### Micro service에서 CORS 에러 처리
+## Micro service에서 CORS 에러 처리
 - 기존 모놀리틱 서버에서 해결한 WebMvcConfigurer 사용
 ```java
 @Configuration
-//public class WebConfig implements WebMvcConfigurer {
+public class WebConfig implements WebMvcConfigurer {
 
     @Override
     public void addCorsMappings(CorsRegistry registry) {
