@@ -63,7 +63,6 @@ public class AuthorizationHeaderFilter extends AbstractGatewayFilterFactory<Auth
         };
     }
 ```
-https://github.com/kimkc/tmax-msa-module-project/wiki/_new
 ## 개선 사항
 - 구체적인 원인 파악 필요: serverWebExchange 불변 이유와 이와 관련된 WebFlux에 대한 추가 공부 필요
  
