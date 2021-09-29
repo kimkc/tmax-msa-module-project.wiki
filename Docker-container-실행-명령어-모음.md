@@ -44,3 +44,7 @@ sudo usermod -a -G docker ec2-user : 도커 명령어 sudo를 생략 설정
 
 
 ## 개선사항
+- 여러 서비스를 실행시켜야 하는 문제로 각 서비스를 docker hub에 배포하여 FE 개발자가 필요한 이미지를 받아 실행시킬 수 있는 환경 구성
+- 추후, 각 서비스를 묶어서 docker-compose로 실행을 단순화 시킬 예정
+- 자주 변경되지 않는 환경 변수는 따로 Config Server에서 관리 필요, 자주 변경되는 환경 변수만 docker, docker-compose의 환경 변수 설정하기
+- k8s를 적용하여 해당 컨테이너는 pod로 묶고, scale out 가능한 MSA 구조 개선 권장
