@@ -4,7 +4,7 @@
     - 관리자 및 사용자 재검증 필요
     - query 마다 해당 사용자 id 필요 = URL에 사용자 id를 전달하지 않기 위함
 3. 2번 header 추가 과정에서 문제 발생
-- `exchange.getRequest().getHeaders().setHeader("userId", claims.get("userId").toString());`
+    - `exchange.getRequest().getHeaders().setHeader("userId", claims.get("userId").toString());`
 ```java
 java.lang.UnsupportedOperationException
     at org.springframework.http.ReadOnlyHttpHeaders.set(ReadOnlyHttpHeaders.java:99)
