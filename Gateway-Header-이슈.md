@@ -67,3 +67,6 @@ public class AuthorizationHeaderFilter extends AbstractGatewayFilterFactory<Auth
 ## 개선 사항
 - 구체적인 원인 파악 필요: serverWebExchange 불변 이유와 이와 관련된 WebFlux에 대한 추가 공부 필요
  
+
+## 참고
+- https://parkcheolu.tistory.com/134
