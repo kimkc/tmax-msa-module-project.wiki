@@ -1,6 +1,6 @@
 ## 문제
 1. 백오피스를 위한 관리자와 유저의 권한을 JWT 파싱한 Claims의 id와 email 값으로 관리자 권한 확인
-2.  파싱한 id와 email을 request header에 담아 Micro service 전달 필요
+2. 파싱한 id와 email을 request header에 담아 Micro service 전달 필요
     - 관리자 및 사용자 재검증 필요
     - query 마다 해당 사용자 id 필요 = URL에 사용자 id를 전달하지 않기 위함
 3. 2번 header 추가 과정에서 문제 발생
