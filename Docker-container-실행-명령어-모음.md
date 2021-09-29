@@ -21,6 +21,9 @@ sudo yum install docker
 sudo service docker start
 sudo usermod -a -G docker ec2-user : 도커 명령어 sudo를 생략 설정
 ```
+### DB
+- 로컬에서는 VOLUME MOUNT를 이용하여 MARIA DB에 DDL 초기화 후, 이미지를 생성하여 허브에 배포
+- RDS 사용
 ### 주의사항
 - 연동이 필요한 부분은 전부 도커 포트포워딩과 인바운드 규칙에 추가 필요
 - 만약 한 ec2안에서 여러 도커 컨테이너를 돌릴 시 네트워크를 만들어 묶어야지 여러 도커끼리 통신 가능
